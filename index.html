@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="فرم درخواست همکاری با ایکس پوینت">
+  <meta name="theme-color" content="#f26322">
+  <title>فرم درخواست همکاری | XPoint</title>
+  <link rel="icon" href="./Xpoint.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./xpoint.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="form-card" aria-labelledby="page-title">
+      <a class="brand-mark" href="./" aria-label="XPoint"><img src="./Xpoint.svg" alt="XPoint"></a>
+
+      <header class="hero">
+        <h1 id="page-title">فرم درخواست همکاری</h1>
+        <p>از اینکه به خانواده ایکس پوینت علاقه‌مند هستید، سپاسگزاریم. لطفاً اطلاعات خود را با دقت تکمیل نمایید.</p>
+      </header>
+
+      <nav class="stepper" aria-label="مراحل فرم">
+        <button type="button" class="step active" data-go="0"><span>۱</span><b>اطلاعات فردی</b></button>
+        <button type="button" class="step" data-go="1"><span>۲</span><b>تحصیلات و مهارت‌ها</b></button>
+        <button type="button" class="step" data-go="2"><span>۳</span><b>سوابق شغلی</b></button>
+        <button type="button" class="step" data-go="3"><span>۴</span><b>رزومه</b></button>
+      </nav>
+
+      <form id="career-form" novalidate>
+        <label class="website-check" aria-hidden="true">وب‌سایت<input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="panel active" data-panel="0">
+          <div class="section-heading"><span>مرحله ۱ از ۴</span><h2>اطلاعات فردی</h2><p>لطفاً اطلاعات خود را به صورت صحیح و کامل وارد کنید.</p></div>
+          <div class="grid">
+            <label>نام و نام خانوادگی <em>*</em><input name="fullName" required autocomplete="name" placeholder="مثال: علی محمدی"></label>
+            <label>کد ملی <em>*</em><input name="nationalId" required inputmode="numeric" maxlength="10" pattern="[0-9۰-۹]{10}" placeholder="مثال: ۰۰۱۲۳۴۵۶۷۸"></label>
+            <label>شماره موبایل <em>*</em><input name="mobile" required inputmode="tel" pattern="09[0-9]{9}" placeholder="مثال: ۰۹۱۲ ۱۲۳ ۴۵۶۷"></label>
+            <label>ایمیل <em>*</em><input name="email" required type="email" dir="ltr" placeholder="ali@example.com"></label>
+            <label>تاریخ تولد <em>*</em>
+              <div class="jalali-date" data-required="true" data-min-year="1320">
+                <select class="jalali-year" aria-label="سال تولد"><option value="">سال</option></select>
+                <select class="jalali-month" aria-label="ماه تولد"><option value="">ماه</option></select>
+                <select class="jalali-day" aria-label="روز تولد"><option value="">روز</option></select>
+                <input class="jalali-value" type="hidden" name="birthDate">
+              </div>
+            </label>
+            <label>شهر محل سکونت <em>*</em><select name="city" required><option value="">انتخاب کنید</option><option>تهران</option><option>کرج</option><option>اصفهان</option><option>شیراز</option><option>مشهد</option><option>تبریز</option><option>سایر</option></select></label>
+            <label>موقعیت شغلی مورد نظر <em>*</em><input name="desiredRole" required placeholder="مثال: کارشناس فروش"></label>
+            <label>موقعیت مکانی ترجیحی <em>*</em><select name="preferredLocation" required><option value="">انتخاب کنید</option><option>حضوری</option><option>دورکاری</option><option>ترکیبی</option></select></label>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="1">
+          <div class="section-heading"><span>مرحله ۲ از ۴</span><h2>تحصیلات و مهارت‌ها</h2><p>آخرین مدرک و مهارت‌هایی را وارد کنید که برای این موقعیت مرتبط هستند.</p></div>
+          <div class="grid">
+            <label>آخرین مدرک تحصیلی <em>*</em><select name="degree" required><option value="">انتخاب کنید</option><option>دیپلم</option><option>کاردانی</option><option>کارشناسی</option><option>کارشناسی ارشد</option><option>دکتری</option></select></label>
+            <label>رشته تحصیلی <em>*</em><input name="major" required placeholder="مثال: مدیریت بازرگانی"></label>
+            <label>نام دانشگاه یا مؤسسه<input name="university"></label>
+            <label>سال فارغ‌التحصیلی<input name="graduationYear" inputmode="numeric" placeholder="مثال: ۱۴۰۱"></label>
+          </div>
+          <fieldset class="skill-box"><legend>مهارت‌های نرم‌افزاری</legend><label><input type="checkbox" name="softwareSkills" value="Word"> Word</label><label><input type="checkbox" name="softwareSkills" value="Excel"> Excel</label><label><input type="checkbox" name="softwareSkills" value="PowerPoint"> PowerPoint</label><label><input type="checkbox" name="softwareSkills" value="Outlook"> Outlook</label><label><input type="checkbox" name="softwareSkills" value="CRM"> CRM</label></fieldset>
+          <div class="grid">
+            <label>سطح زبان انگلیسی<select name="englishLevel"><option value="">انتخاب کنید</option><option>مقدماتی</option><option>متوسط</option><option>خوب</option><option>پیشرفته</option></select></label>
+            <label>لینک نمونه‌کار یا پروفایل<input name="portfolio" type="url" dir="ltr" placeholder="https://"></label>
+            <label class="wide">سایر مهارت‌های مرتبط<textarea name="otherSkills" rows="3"></textarea></label>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="2">
+          <div class="section-heading"><span>مرحله ۳ از ۴</span><h2>سوابق شغلی</h2><p>هر تعداد سابقه کاری که دارید به ترتیب وارد کنید.</p></div>
+          <fieldset class="radio-box"><legend>در حال حاضر شاغل هستید؟ <em>*</em></legend><label><input type="radio" name="employmentStatus" value="بله" required> بله</label><label><input type="radio" name="employmentStatus" value="خیر"> خیر</label></fieldset>
+          <div class="experience-list" id="experience-list" aria-live="polite"></div>
+          <button type="button" class="add-experience" id="add-experience"><span>＋</span> افزودن سابقه دیگر</button>
+          <div class="grid">
+            <label>حقوق مورد انتظار (تومان)<input id="expected-salary-display" type="text" inputmode="numeric" autocomplete="off" placeholder="مثال: 35,000,000"><input id="expected-salary" name="expectedSalary" type="hidden"></label>
+            <label>زمان امکان شروع همکاری<select name="availability"><option value="">انتخاب کنید</option><option>بلافاصله</option><option>تا دو هفته آینده</option><option>تا یک ماه آینده</option><option>بیش از یک ماه</option></select></label>
+          </div>
+        </div>
+
+        <div class="panel" data-panel="3">
+          <div class="section-heading"><span>مرحله ۴ از ۴</span><h2>رزومه</h2><p>رزومه را بارگذاری کنید و اطلاعات خود را یک‌بار مرور کنید.</p></div>
+          <label class="dropzone" id="dropzone"><input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx"><span class="upload-icon">☁</span><b id="file-label">رزومه را انتخاب کنید یا اینجا بکشید</b><small>اختیاری — PDF، DOC یا DOCX — حداکثر ۵ مگابایت</small></label>
+          <label>توضیحات تکمیلی<textarea name="notes" rows="4" placeholder="اگر نکته‌ای برای بررسی درخواست شما مهم است، اینجا بنویسید."></textarea></label>
+          <label>از چه طریقی با فرصت شغلی آشنا شدید؟<select name="source"><option value="">انتخاب کنید</option><option>لینکدین</option><option>جابینجا</option><option>ایران تلنت</option><option>معرفی دوستان</option><option>وب‌سایت شرکت</option><option>سایر</option></select></label>
+          <div class="review" id="review"></div>
+          <label class="consent"><input type="checkbox" name="consent" value="تأیید شده" required><span>صحت اطلاعات واردشده را تأیید می‌کنم و با بررسی آن‌ها توسط واحد منابع انسانی موافقم.</span></label>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn secondary" id="prev" hidden>مرحله قبل</button>
+          <button type="button" class="btn primary" id="next">مرحله بعد <span>←</span></button>
+          <button type="submit" class="btn primary submit" id="submit" hidden>ثبت درخواست <span>✓</span></button>
+        </div>
+        <p class="privacy">اطلاعات شما محرمانه می‌ماند و فقط برای بررسی درخواست همکاری استفاده خواهد شد.</p>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <template id="experience-template">
+    <article class="experience-card">
+      <header><div><span class="experience-index"></span><h3>سابقه شغلی</h3></div><button type="button" class="remove-experience" aria-label="حذف این سابقه">حذف</button></header>
+      <div class="grid">
+        <label>نام محل کار<input name="experienceEmployer" placeholder="مثال: شرکت ایکس"></label>
+        <label>عنوان شغلی<input name="experienceTitle" placeholder="مثال: کارشناس فروش"></label>
+        <label>تاریخ شروع همکاری
+          <div class="jalali-date" data-min-year="1350">
+            <select class="jalali-year" aria-label="سال شروع"><option value="">سال</option></select>
+            <select class="jalali-month" aria-label="ماه شروع"><option value="">ماه</option></select>
+            <select class="jalali-day" aria-label="روز شروع"><option value="">روز</option></select>
+            <input class="jalali-value" type="hidden" name="experienceStartDate">
+          </div>
+        </label>
+        <label>تاریخ پایان همکاری
+          <div class="jalali-date" data-min-year="1350">
+            <select class="jalali-year" aria-label="سال پایان"><option value="">سال</option></select>
+            <select class="jalali-month" aria-label="ماه پایان"><option value="">ماه</option></select>
+            <select class="jalali-day" aria-label="روز پایان"><option value="">روز</option></select>
+            <input class="jalali-value" type="hidden" name="experienceEndDate">
+          </div>
+        </label>
+        <label class="wide">شرح مسئولیت‌ها و علت پایان همکاری<textarea name="experienceDescription" rows="3" placeholder="مسئولیت‌های اصلی، دستاوردها و علت پایان همکاری را بنویسید."></textarea></label>
+      </div>
+    </article>
+  </template>
+  <script src="./submit-controller.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
